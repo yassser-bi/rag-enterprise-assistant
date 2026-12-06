@@ -1,0 +1,22 @@
+# Cœur
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-community>=0.4   # FAISS
+langchain-chroma>=1.0
+faiss-cpu>=1.8
+pypdf>=5.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic-settings>=2.4
+
+# Fournisseurs LLM / embeddings (installer ceux que tu utilises)
+langchain-openai>=1.0      # OpenAI + Azure OpenAI
+langchain-anthropic>=1.0   # Claude
+# langchain-mistralai      # Mistral
+# langchain-ollama         # LLaMA / Mistral en local
+# langchain-huggingface sentence-transformers  # embeddings open source
+
+# UI de démo
+streamlit>=1.38
+requests>=2.32

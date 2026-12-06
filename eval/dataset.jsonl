@@ -1,0 +1,8 @@
+{"question": "Combien de jours de télétravail sont autorisés par semaine ?", "expected_source": "politique_teletravail.md", "expected_keywords": ["deux jours"]}
+{"question": "Quel est le montant de l'indemnité de télétravail ?", "expected_source": "politique_teletravail.md", "expected_keywords": ["30 euros"]}
+{"question": "Quel jour la présence au bureau est-elle obligatoire ?", "expected_source": "politique_teletravail.md", "expected_keywords": ["lundi"]}
+{"question": "Combien de jours de congés payés acquiert-on par mois ?", "expected_source": "conges.md", "expected_keywords": ["2,5"]}
+{"question": "Combien de jours de congés peut-on reporter sur l'année suivante ?", "expected_source": "conges.md", "expected_keywords": ["cinq jours"]}
+{"question": "Combien de jours de congé pour un mariage ?", "expected_source": "conges.md", "expected_keywords": ["quatre jours"]}
+{"question": "Dans quel délai faut-il transmettre un arrêt maladie ?", "expected_source": "conges.md", "expected_keywords": ["48 heures"]}
+{"question": "Le VPN est-il obligatoire en télétravail ?", "expected_source": "politique_teletravail.md", "expected_keywords": ["VPN"]}
