@@ -17,7 +17,7 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - name: Lint
         run: ruff check .
-      - name: Tests (mode fake : aucune clé API nécessaire)
+      - name: "Tests (mode fake, sans clé API)"
         run: pytest -q
       - name: Évaluation RAG (fumée)
         run: python -m eval.evaluate
